@@ -9,7 +9,7 @@
 | 站 | Repo | 做的 deliverable |
 |---|---|---|
 | devotions.wordnspirit.com | AbrahamChan1965/devotions | 每週一至六的靈修（中英） |
-| sermon.wordnspirit.com | AbrahamChan1965/lectionary-sermon- | 每週主日講章（一週只顯示當週） |
+| sermon.wordnspirit.com | AbrahamChan1965/wns-deliverables-pipeline | 每週主日講章（一週只顯示當週） |
 | music.wordnspirit.com | AbrahamChan1965/music | 每週的歌（聖言音匠） |
 | workout.wordnspirit.com | AbrahamChan1965/workout | 遊戲化查經（B-S1、S2……）＋聖言健身歌（動起來用的歌與影片） |
 
